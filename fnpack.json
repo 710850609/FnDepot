@@ -33,7 +33,7 @@
       "x86",
       "arm"
     ],
-    "version": "1.0.1-16",
+    "version": "1.0.2-16",
     "author": "BoB",
     "author_url": "https://github.com/710850609",
     "download_url": "https://github.com/710850609/fpk-adguardhome/releases/download/0.107.72-13/AdGuardHome-0.107.72-13-x86.fpk",
@@ -41,13 +41,13 @@
     "install_type": "存储空间",
     "size": "12",
     "history": {},
-    "changelog": "详见 [CHANGELOG.md](./CHANGELOG.md)",
+    "changelog": "- 更新AdGuardHome版本",
     "arch_diff": {
       "x86": {
-        "download_url": "https://github.com/710850609/fpk-adguardhome/releases/download/1.0.1-16/AdGuardHome-1.0.1-16-amd64.fpk"
+        "download_url": "https://github.com/710850609/fpk-adguardhome/releases/download/1.0.2-16/AdGuardHome-1.0.2-16-amd64.fpk"
       },
       "arm": {
-        "download_url": "https://github.com/710850609/fpk-adguardhome/releases/download/1.0.1-16/AdGuardHome-1.0.1-16-aarch64.fpk"
+        "download_url": "https://github.com/710850609/fpk-adguardhome/releases/download/1.0.2-16/AdGuardHome-1.0.2-16-aarch64.fpk"
       }
     }
   },
