@@ -136,7 +136,7 @@
       "x86",
       "arm"
     ],
-    "version": "2.7.020604",
+    "version": "3.0.020701",
     "author": "BoB",
     "author_url": "https://github.com/710850609",
     "download_url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.2.020604/EasyTier-EUI-fnos-x86_64-2.2.020604.fpk",
@@ -146,15 +146,15 @@
     "history": {},
     "arch_diff": {
       "x86": {
-        "download_url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.7.020604/EasyTier-EUI-fnos-x86_64-2.7.020604.fpk",
+        "download_url": "https://github.com/710850609/EasyTier-EUI/releases/download/3.0.020701/EasyTier-EUI-fnos-x86_64-3.0.020701.fpk",
         "size": "9"
       },
       "arm": {
-        "download_url": "https://github.com/710850609/EasyTier-EUI/releases/download/2.7.020604/EasyTier-EUI-fnos-aarch64-2.7.020604.fpk",
+        "download_url": "https://github.com/710850609/EasyTier-EUI/releases/download/3.0.020701/EasyTier-EUI-fnos-aarch64-3.0.020701.fpk",
         "size": "11"
       }
     },
-    "changelog": "- 优化：安卓首个配置，默认开启启动重连功能\n- 优化：安卓快捷设置磁贴启动VPN，默认不打开WebView界面，静默后台运行，仅显示系统通知，减少运存使用（参考值：90-60MB）\n- 修复：安卓快捷设置磁贴启动VPN，默认当前设备显示localhost，而不是设备名称\n----\n- 优化：减少滚动日志大小，安卓版本默认关闭日志\n- 优化：安卓版本快捷设置磁贴状态显示，更精准\n- 优化：安装内核显示进度\n- 优化：保存配置时，如果是运行中配置，且保存的配置没启动成功，则回滚到上一个配置\n- 修复：修复启动应用时 stun 没自动恢复启动（仅 FnOS / FygoOS / Docker 版本支持开机运行）\n----\n- 优化：【配置】页面，新增 DeepWiKi AI 问答入口 \n- 优化：减少STUN日志生成量\n- 修复：清理日志后，stun 报错找不到日志目录\n----\n- 修复：部分场景下，自更新失败\n- 修复：重命名后，自启被关闭\n- 新增：Windows、MacOS 版本支持系统托盘开关，可选在【设置】页面关闭([Issues #11](https://github.com/710850609/EasyTier-EUI/issues/11))\n- 新增：安卓版本支持多配置同时运行（需要 EasyTier 2.7.1及其以上版本）\n---\n- 优化：Linux版本stun keep live期间断网处理（飞牛系统自更新的，需要重启stun才生效）\n- 优化：飞牛版本兼容云电脑环境状态识别\n\n----\n- Optimization: Enable auto-reconnect by default for the first configuration on Android\n- Optimization: Android Quick Settings tile now starts VPN silently in the background without opening the WebView, showing only system notification, reducing memory usage (reference: 90→60MB)\n- Fix: Android Quick Settings tile VPN start now displays actual device name instead of localhost\n----\n- Optimization: Reduced rolling log size, logging is disabled by default on Android\n- Optimization: More accurate status display for the Android Quick Settings tile\n- Optimization: Show installation progress for the core\n- Optimization: When saving a config, if the running config fails to start after saving, it now rolls back to the previous config\n- Fix: Fixed STUN not auto-restarting when the app starts (only FnOS / FygoOS / Docker versions support running at boot)\n----\n- Improvement: Added DeepWiki AI Q&A entry on the [Config] page\n- Improvement: Reduced STUN log generation volume\n- Fix: STUN reported log directory not found error after clearing logs\n----\n- Fix: Self-update failed in some scenarios\n- Fix: Auto-start was disabled after renaming\n- New: Windows and macOS versions now support system tray toggle, with an option to disable it on the [Settings] page ([Issues #11](https://github.com/710850609/EasyTier-EUI/issues/11))\n- New: Android version now supports running multiple configs simultaneously (requires EasyTier 2.7.1 or above)\n----\n- Optimization: On Linux, handle network disconnection during STUN keep-alive (for FeiNiu system self-updates; requires restarting STUN to take effect)\n- Optimization: FeiNiu version now supports state detection in cloud computer (desktop) environments, accommodating suspend/wake behavior"
+    "changelog": "新增：新增配置项：自动获取公网IPv6、共享公网IPv6子网、公网IPv6子网前缀 优化：分享网络配置，支持识别混合自建stun节点或社区节点 修复：win系统支持下载20261109版本 natmap 修复：安卓非aarch64版本、部分安卓系统加载内置内核失败问题 变动：不再提供 armv7 和 x86 架构安卓版本 新增：【设置】页面新增「安全访问」：访问密码 + HTTPS 访问(Issues #16) 新增：【设置】页面支持导出日志 优化：STUN dynv6 的 httpToken 字段改为密码输入框，支持显示/隐藏 优化：前端统一各页面配色 优化：【节点】页面配置名过长显示问题 新增：【设置】页面支持设置牌有效期 新增：飞牛版本加入证书签名 优化：移动端tip弹出溢出屏幕问题 优化：win、mac版本启动显示等待画面 优化：部分操作提供震动触感 变更：根据飞牛新上架版本限制，统一上游使用新版本号规则 新增：【配置】页面支持压缩算法 LZO、 UDP 向前纠错（需要内核>=2.7.1） 优化：界面UI 新增：【配置】支持配置魔法 DNS 静态记录区域（需要内核>=2.7.1） 变更：内置内核 EasyTier 版本升级为 2.7.1 优化：【配置】扫码支持双指缩放摄像头取景 优化：界面UI 新增：【配置】页面支持主题色设置 新增：【配置】页面支持简单网络体检 优化：飞牛版本适配 App WebUI 容器 优化：扫码识别成功率 优化：飞牛应用图标 优化：新快速组网向导 优化：界面UI 优化：界面UI"
   },
   "fndepot.source": {
     "display_name": "FnDepot应用源",
